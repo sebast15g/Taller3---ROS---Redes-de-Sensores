@@ -42,9 +42,11 @@ Antes de levantar los contenedores, es fundamental **exponer el puerto USB del A
 Esto se hace con el servicio **usbipd-win**.
 
 1. Conectar el Arduino y verifica el puerto:
+
     usbipd list
 
     usbipd attach --wsl --busid 1-5
+
 
 
 
