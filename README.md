@@ -23,16 +23,16 @@ El objetivo es construir una red de sensores donde los datos son capturados desd
 
 | Contenedor | Imagen base | Descripción funcional |
 |-------------|-------------|-----------------------|
-| **ros2_sub_monitor** | `sebast15g/ros2_sub_monitor:t3` | Nodo ROS2 encargado de monitorear y recibir datos de los tópicos publicados. |
 | **ros2_sniff_taller3** | `sebast15g/ros2_sniff_taller3:t3` | Nodo ROS2 que realiza la lectura serial desde el Arduino y los publica hacia la red ROS2. |
+| **ros2_sub_monitor** | `sebast15g/ros2_sub_monitor:t3` | Nodo ROS2 encargado de monitorear y recibir datos de los tópicos publicados (USADO PARA VERIFICAR COMUNICACION CON QOS). |
 | **influxdb** | `sebast15g/influxdb:2.7-t3` | Base de datos temporal (Time Series DB) donde se almacenan las mediciones de los sensores. |
 | **grafana** | `sebast15g/grafana:latest-t3` | Plataforma de visualización conectada a InfluxDB, utilizada para crear paneles dinámicos con las mediciones. |
 
 > 🔗 **Links a Docker Hub:**
-> - [ros2_sub_monitor](https://hub.docker.com/r/sebast15g/ros2_sub_monitor)
-> - [ros2_sniff_taller3](https://hub.docker.com/r/sebast15g/ros2_sniff_taller3)
-> - [influxdb](https://hub.docker.com/r/sebast15g/influxdb)
-> - [grafana](https://hub.docker.com/r/sebast15g/grafana)
+> - [ros2_sniff_taller3]([https://hub.docker.com/r/sebast15g/ros2_sniff_taller3](https://hub.docker.com/repository/docker/sebast15g/ros2_sniff_taller3/general))
+> - [ros2_sub_monitor](https://hub.docker.com/repository/docker/sebast15g/ros2_sub_monitor/general)
+> - [influxdb](https://hub.docker.com/repository/docker/sebast15g/influxdb/general)
+> - [grafana]([https://hub.docker.com/r/sebast15g/grafana](https://hub.docker.com/repository/docker/sebast15g/grafana/general))
 
 ---
 
@@ -43,4 +43,5 @@ Esto se hace con el servicio **usbipd-win**.
 
 1. Conectar el Arduino y verifica el puerto:
     usbipd list
+
     usbipd attach --wsl --busid 1-5
