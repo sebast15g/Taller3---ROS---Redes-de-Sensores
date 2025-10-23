@@ -1,0 +1,49 @@
+version: "3.8"
+services:
+  ros2_sub_monitor:
+    image: sebast15g/ros2_sub_monitor:t3
+    container_name: ros2_sub_monitor
+    networks:
+      - sensor_net
+
+  ros2_sniff_taller3:
+    image: sebast15g/ros2_sniff_taller3:t3
+    container_name: ros2_sniff_taller3
+    networks:
+      - sensor_net
+
+  influxdb:
+    image: sebast15g/influxdb:2.7-t3
+    container_name: influxdb
+    ports:
+      - "8086:8086"
+    environment:
+      - DOCKER_INFLUXDB_INIT_MODE=setup
+      - DOCKER_INFLUXDB_INIT_USERNAME=admin
+      - DOCKER_INFLUXDB_INIT_PASSWORD=admin12345
+      - DOCKER_INFLUXDB_INIT_ORG=taller3
+      - DOCKER_INFLUXDB_INIT_BUCKET=sensores
+    volumes:
+      - influxdb-data:/var/lib/influxdb2
+    networks:
+      - sensor_net
+
+  grafana:
+    image: sebast15g/grafana:latest-t3
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    depends_on:
+      - influxdb
+    volumes:
+      - grafana-data:/var/lib/grafana
+    networks:
+      - sensor_net
+
+networks:
+  sensor_net:
+    driver: bridge
+
+volumes:
+  influxdb-data:
+  grafana-data:
