@@ -12,10 +12,9 @@ El objetivo es construir una red de sensores donde los datos son capturados desd
 | Carpeta / Archivo | Descripción |
 |--------------------|-------------|
 | **nodes/** | Contiene los nodos en Python que publican y suscriben datos mediante ROS2. |
-| **monitor_sensor.py** | Nodo que recibe los datos desde el microcontrolador y los publica en un tópico de ROS2. |
-| **processor_grafana_node.py** | Nodo que procesa los mensajes, los almacena en InfluxDB y los prepara para visualización en Grafana. |
 | **arduino/cap_datos.ino** | Código del Arduino que toma las lecturas del sensor y las envía por puerto serial. |
 | **docker-compose.yml** | Archivo de orquestación que lanza todos los contenedores interconectados (ROS2, InfluxDB, Grafana). |
+| **Guazhima_Sebastian_Taller3_WSN** | Archivo del reporte realizado sobre el desarrollo del taller. |
 
 ---
 
@@ -45,4 +44,5 @@ Esto se hace con el servicio **usbipd-win**.
     usbipd list
 
     usbipd attach --wsl --busid 1-5
+
 
