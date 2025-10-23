@@ -29,10 +29,10 @@ El objetivo es construir una red de sensores donde los datos son capturados desd
 | **grafana** | `sebast15g/grafana:latest-t3` | Plataforma de visualización conectada a InfluxDB, utilizada para crear paneles dinámicos con las mediciones. |
 
 > 🔗 **Links a Docker Hub:**
-> - [ros2_sniff_taller3]([https://hub.docker.com/r/sebast15g/ros2_sniff_taller3](https://hub.docker.com/repository/docker/sebast15g/ros2_sniff_taller3/general))
+> - [ros2_sniff_taller3](https://hub.docker.com/repository/docker/sebast15g/ros2_sniff_taller3/general)
 > - [ros2_sub_monitor](https://hub.docker.com/repository/docker/sebast15g/ros2_sub_monitor/general)
 > - [influxdb](https://hub.docker.com/repository/docker/sebast15g/influxdb/general)
-> - [grafana]([https://hub.docker.com/r/sebast15g/grafana](https://hub.docker.com/repository/docker/sebast15g/grafana/general))
+> - [grafana](https://hub.docker.com/repository/docker/sebast15g/grafana/general)
 
 ---
 
@@ -45,3 +45,4 @@ Esto se hace con el servicio **usbipd-win**.
     usbipd list
 
     usbipd attach --wsl --busid 1-5
+
