@@ -15,6 +15,7 @@ El objetivo es construir una red de sensores donde los datos son capturados desd
 | **arduino/cap_datos.ino** | Código del Arduino que toma las lecturas del sensor y las envía por puerto serial. |
 | **docker-compose.yml** | Archivo de orquestación que lanza todos los contenedores interconectados (ROS2, InfluxDB, Grafana). |
 | **Guazhima_Sebastian_Taller3_WSN** | Archivo del reporte realizado sobre el desarrollo del taller. |
+| **evidencias/** | Contiene las capturas realizadas del sistema en funcionamiento. |
 
 ---
 
@@ -44,5 +45,6 @@ Esto se hace con el servicio **usbipd-win**.
     usbipd list
 
     usbipd attach --wsl --busid 1-5
+
 
 
